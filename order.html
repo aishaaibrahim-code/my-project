@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>اطلب - الاتحاد للبن والشاي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- الشريط العلوي -->
+  <div class="navbar">
+ <div class="logo"> الاتحاد<img class="img" src="./image/3 (1).webp">
+     
+    </div>
+        <div class="links">
+     <button class="btnn"><a href="index.html">الرئيسية</a></button> 
+     <button class="btnn1"><a href="products.html">المنتجات</a></button> 
+     <button class="btnn2"><a href="order.html">اطلب</a></button>  
+    </div>
+    <div class="clear"></div>
+  </div>
+
+  <h2 class="title">اطلب منتجك</h2>
+
+  <!-- نموذج الطلب -->
+  <div class="form">
+
+    <p>المنتج:</p>
+    <select id="item">
+      <option>بن برازيلي</option>
+      <option>بن كولومبي</option>
+      <option>بن يمني</option>
+      <option>بن مع هال</option>
+      <option>شاي أسود</option>
+      <option>شاي أخضر</option>
+      <option>بابونج</option>
+      <option>زهورات</option>
+    </select>
+
+    <p>الوزن:</p>
+    <select id="weight">
+      <option>ربع كيلو</option>
+      <option>نصف كيلو</option>
+      <option>كيلو</option>
+    </select>
+
+    <p>رقم الهاتف:</p>
+    <input type="text" id="phone">
+
+    <br><br>
+    <button onclick="sendOrder()">أرسل الطلب</button>
+
+    <!-- هنا تظهر رسالة تأكيد الطلب -->
+    <p id="result"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>المنتجات - الاتحاد للبن والشاي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- الشريط العلوي -->
+  <div class="navbar">
+    <div class="logo">الاتحاد ☕</div>
+    <div class="links">
+      <button class="btnn"><a href="index.html">الرئيسية</a></button>
+      <button class="btnn1"><a href="products.html">المنتجات</a></button>
+     <button class="btnn2"> <a href="order.html">اطلب</a></button>
+    </div>
+    <div class="clear"></div>
+  </div>
+
+  <h2 class="title">منتجاتنا</h2>
+
+  <!-- جدول أنواع البن -->
+  <table>
+    <tr>
+      <th>أنواع البن</th>
+      <th>سعر الكيلو</th>
+      <th></th>
+    </tr>
+    <tr>
+      <td>بن برازيلي</td>
+      <td>180,000 ل.س</td>
+      <td><button onclick="addItem('بن برازيلي')">أضف</button></td>
+    </tr>
+    <tr>
+      <td>بن كولومبي</td>
+      <td>220,000 ل.س</td>
+      <td><button onclick="addItem('بن كولومبي')">أضف</button></td>
+    </tr>
+    <tr>
+      <td>بن يمني</td>
+      <td>300,000 ل.س</td>
+      <td><button onclick="addItem('بن يمني')">أضف</button></td>
+    </tr>
+    <tr>
+      <td>بن مع هال</td>
+      <td>200,000 ل.س</td>
+      <td><button onclick="addItem('بن مع هال')">أضف</button></td>
+    </tr>
+  </table>
+
+  <!-- جدول أنواع الشاي والأعشاب -->
+  <table>
+    <tr>
+      <th>الشاي والأعشاب</th>
+      <th>سعر الكيلو</th>
+      <th></th>
+    </tr>
+    <tr>
+      <td>شاي أسود</td>
+      <td>90,000 ل.س</td>
+      <td><button onclick="addItem('شاي أسود')">أضف</button></td>
+    </tr>
+    <tr>
+      <td>شاي أخضر</td>
+      <td>110,000 ل.س</td>
+      <td><button onclick="addItem('شاي أخضر')">أضف</button></td>
+    </tr>
+    <tr>
+      <td>بابونج</td>
+      <td>80,000 ل.س</td>
+      <td><button onclick="addItem('بابونج')">أضف</button></td>
+    </tr>
+    <tr>
+      <td>زهورات</td>
+      <td>100,000 ل.س</td>
+      <td><button onclick="addItem('زهورات')">أضف</button></td>
+    </tr>
+  </table>
+
+  <!-- هنا يظهر عدد المنتجات المضافة -->
+  <p class="counter">عدد المنتجات المضافة: <span id="count">0</span></p>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

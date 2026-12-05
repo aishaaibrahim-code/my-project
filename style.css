@@ -1,0 +1,227 @@
+/* تنسيق الصفحة كاملة */
+body {
+  font-family: "Traditional Arabic", "Times New Roman", serif;
+  font-size: 19px;
+  background-color: #fffaf2;
+  color: #3b2a20;
+  margin: 0;
+}
+
+/* الأزرار والخانات تأخذ نفس خط الصفحة */
+button,
+input,
+select {
+  font-family: inherit;
+  font-size: 17px;
+}
+
+/* الشريط العلوي */
+.navbar {
+  background-color: white;
+  padding: 15px 40px;
+}
+
+/* اسم الكافيه على اليمين */
+.logo {
+ 
+  float: right ;
+  color: rgb(126, 53, 53);
+  text-align: center;
+  font-size: 50px;
+  font-weight: bold;
+}
+.img{
+  float: right;
+  width: 100px;
+  height: 80px;
+}
+.btnn{
+  background-color: #863d36;
+  text-decoration: none;
+  
+  padding:5px 5px;
+  border-radius:10px;
+  
+}
+.btnn1{
+  background-color: #863d36;
+  text-decoration: none;
+  font-size: 10px;
+  text-align: center;
+  padding:5px 5px;
+  border-radius:10px;
+  
+  
+}
+.btnn2{
+  background-color: #863d36;
+  
+   text-decoration: none;
+  
+  padding:5px 5px;
+  border-radius:10px;
+  
+}
+
+
+/* الروابط على اليسار */
+.links {
+  float: left;
+  margin-top: 5px;
+}
+
+.links a {
+  border: #7b2d26;
+  box-shadow: #5f2722;
+  color: rgb(250, 245, 245);
+  text-align: center;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 20px;
+}
+
+/* لإلغاء تأثير float */
+.clear {
+  clear: both;
+}
+
+/* الواجهة الكبيرة */
+.banner {
+   background-image: url(./image/i.webp);
+  
+  
+   background-repeat: no-repeat;
+    background-size: cover; 
+
+  /* background-attachment: fixed; */
+
+  background-color: #f3e3c3; 
+ 
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.banner h1 {
+  
+  
+   color: #ffffff; 
+  font-size: 60px;
+  font-weight: bold;
+  margin: 10;
+}
+
+.banner p {
+  font-size:30px;
+  color: #f3e3c3;
+}
+
+/* زر الواجهة */
+.btn {
+  display: inline-block;
+  background-color: #7b2d26;
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+  padding:20px 40px;
+  border-radius: 25px;
+}
+
+/* بطاقات المعلومات */
+.cards {
+  text-align: center;
+  padding: 30px;
+}
+
+.card {
+  display: inline-block;
+  width: 250px;
+  background-color: white;
+  border-top: 4px solid #7b2d26;
+  margin: 10px;
+  padding: 15px;
+  vertical-align: top;
+}
+
+.card h3 {
+  color: #7b2d26;
+}
+
+/* عنوان الصفحة */
+.title {
+  text-align: center;
+  color: #7b2d26;
+}
+
+/* جداول المنيو */
+table {
+  width: 600px;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th {
+  width: 33%;
+  background-color: #7b2d26;
+  color: white;
+  padding: 12px;
+  text-align: right;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #dddddd;
+}
+
+/* تلوين الصفوف بالتناوب */
+tr:nth-child(even) {
+  background-color: #fbf1e1;
+}
+
+/* زر "أضف" */
+td button {
+  background-color: #7b2d26;
+  color: white;
+  border: none;
+  padding: 6px 18px;
+  border-radius: 15px;
+}
+
+/* عدّاد المشروبات */
+.counter {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+/* نموذج الطلب */
+.form {
+  background-color: white;
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border-top: 4px solid #7b2d26;
+}
+
+.form input,
+.form select {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+  /* border-color: #7b2d26; */
+
+.form button {
+  background-color: #5f2722;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  font-size: 16px;
+  border-radius: 20px;
+
+}
+
+/* رسالة تأكيد الطلب */
+#result {
+  color: #7b2d26;
+  font-weight: bold;
+}
